@@ -1,0 +1,49 @@
+merchant_id,merchant_name,merchant_category
+M0001,City Power,Bill Payment
+M0002,Metro Water,Bill Payment
+M0003,Home Internet,Bill Payment
+M0004,FastFiber,Bill Payment
+M0005,State Gas,Bill Payment
+M0006,EduFees,Bill Payment
+M0007,HealthInsure,Bill Payment
+M0008,TaxEasy,Bill Payment
+M0009,TopupHub,Mobile Topup
+M0010,MobileMax,Mobile Topup
+M0011,AirTimeNow,Mobile Topup
+M0012,QuickReload,Mobile Topup
+M0013,DataBoost,Mobile Topup
+M0014,PhoneCredit,Mobile Topup
+M0015,TelcoExpress,Mobile Topup
+M0016,TapTopup,Mobile Topup
+M0017,ShopSquare,E-commerce
+M0018,MegaMart Online,E-commerce
+M0019,DailyDeals,E-commerce
+M0020,CartWave,E-commerce
+M0021,BuyBasket,E-commerce
+M0022,ClickNShip,E-commerce
+M0023,UrbanCart,E-commerce
+M0024,FlashMarket,E-commerce
+M0025,GameVault,Gaming
+M0026,XP Store,Gaming
+M0027,LootPass,Gaming
+M0028,GG Arena,Gaming
+M0029,SkinMarket,Gaming
+M0030,PlayCoins,Gaming
+M0031,QuestTopup,Gaming
+M0032,BattleHub,Gaming
+M0033,RideGo,Transport
+M0034,MetroTransit,Transport
+M0035,SwiftCab,Transport
+M0036,FuelFast,Transport
+M0037,TollLink,Transport
+M0038,ParkingPro,Transport
+M0039,BusEasy,Transport
+M0040,RailConnect,Transport
+M0041,FreshBasket,Groceries
+M0042,DailyMart,Groceries
+M0043,GreenCart,Groceries
+M0044,QuickGrocer,Groceries
+M0045,FamilyFoods,Groceries
+M0046,LocalHarvest,Groceries
+M0047,EasySuper,Groceries
+M0048,MarketOne,Groceries
